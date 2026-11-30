@@ -7,7 +7,7 @@
   <key>CFBundleExecutable</key>
   <string>AcSoftAes</string>
   <key>CFBundleIdentifier</key>
-  <string>com.a64core.driver.AcSoftAes</string>
+  <string>org.a64core.driver.AcSoftAes</string>
   <key>CFBundleInfoDictionaryVersion</key>
   <string>6.0</string>
   <key>CFBundleName</key>
@@ -23,13 +23,13 @@
     <key>AcSoftAes</key>
     <dict>
       <key>CFBundleIdentifier</key>
-      <string>com.a64core.driver.AcSoftAes</string>
+      <string>org.a64core.driver.AcSoftAes</string>
       <key>IOClass</key>
       <string>AcSoftAes</string>
       <key>IOMatchCategory</key>
       <string>AcSoftAes</string>
       <key>IOPersonalityPublisher</key>
-      <string>com.a64core.driver.AcSoftAes</string>
+      <string>org.a64core.driver.AcSoftAes</string>
       <key>IOProviderClass</key>
       <string>IOResources</string>
       <key>IOResourceMatch</key>
